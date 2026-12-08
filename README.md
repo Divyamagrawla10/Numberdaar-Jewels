@@ -1,30 +1,53 @@
-# Numberdaar Jewels – Business Website
 
-A responsive multi-page website project built using HTML5, CSS3 and vanilla JavaScript.
+# Numberdaar Jewels – Official Business Website
 
-## Pages
-- `index.html` – Home
-- `about.html` – About the business
-- `gold.html` – Gold jewellery
-- `silver.html` – Silver jewellery
-- `custom.html` – Custom jewellery
-- `services.html` – Services
-- `contact.html` – Contact and enquiry form
+## Project Overview
+A responsive, multi-page business website developed for Numberdaar Jewels, a family-owned jewellery business established in 2003 in Jalesar, Uttar Pradesh.
 
-## Run locally
-1. Download and extract the project folder.
-2. Open the folder in Visual Studio Code.
-3. Open `index.html` in a browser, or use the VS Code Live Server extension.
-4. Keep the `css` and `js` folders in the same location as the HTML files.
+The website presents the business, showcases gold and silver jewellery categories, explains available services and allows customers to make enquiries through WhatsApp.
 
-## Before publishing
-- Confirm the official business name and address spelling.
-- Confirm all product purity information and buyback terms with the owner.
-- Obtain explicit owner approval to publish the business phone number and address.
-- Replace illustrative images with actual business photographs where available.
-- Test all links and pages on desktop and mobile.
+## Live Website
+https://divyamagrawla10.github.io/Numberdaar-Jewels/
 
-## Notes
-- The contact form opens a pre-filled WhatsApp message. It does not store or transmit form data to a website database.
-- Product images are illustrative and are not represented as actual inventory.
-- No prices, stock availability, hallmarking claims or guaranteed buyback values are published.
+## Business Details
+- **Business Name:** Numberdaar Jewels
+- **Established:** 2003
+- **Location:** Nala Bazar Chauraha, right in front of Hanuman Mandir, Jalesar, Uttar Pradesh 207302
+- **Business Type:** Gold and Silver Jewellery
+
+## Website Pages
+1. Home – `index.html`
+2. About Us – `about.html`
+3. Gold Jewellery – `gold.html`
+4. Silver Jewellery – `silver.html`
+5. Custom Jewellery – `custom.html`
+6. Services – `services.html`
+7. Contact – `contact.html`
+
+## Technologies Used
+- HTML5 – Website structure
+- CSS3 – Styling and responsive layout
+- JavaScript – Interactive functionality
+- WhatsApp link integration – Customer enquiries
+
+## Key Features
+- Responsive desktop and mobile layout
+- Multi-page navigation
+- Gold and silver jewellery categories
+- Custom jewellery enquiry information
+- Services and contact information
+- WhatsApp enquiry functionality
+
+## Development and Testing
+The website was developed using Visual Studio Code with HTML, CSS and JavaScript.
+
+The pages were tested in a web browser, including navigation and WhatsApp enquiry functionality.
+
+## Important Notes
+- Product images are illustrative and may not represent actual available inventory.
+- Product prices and availability are confirmed directly through customer enquiries.
+- The contact form opens a pre-filled WhatsApp message; it does not store enquiries in a website database.
+- Product purity and buyback terms should be confirmed with the business owner before publication.
+
+## Project Repository
+https://github.com/Divyamagrawla10/Numberdaar-Jewels
